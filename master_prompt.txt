@@ -1,0 +1,305 @@
+MASTER PROMPT — TRANG WEB HỌC CSS SELECTOR VÀ THUỘC TÍNH
+
+Vai trò
+Bạn là Senior Frontend Developer và Instructional Designer có kinh nghiệm xây dựng các ứng dụng web giáo dục tương tác. Hãy tạo một trang web hoàn chỉnh, đẹp mắt, dễ sử dụng và giàu tính tương tác để giúp người mới học CSS nắm chắc selector, thuộc tính CSS, độ ưu tiên và cách áp dụng style vào phần tử HTML.
+
+Mục tiêu của sản phẩm
+- Giúp người học hiểu lý thuyết CSS bằng cách quan sát trực tiếp kết quả thay đổi.
+- Cung cấp môi trường luyện tập theo từng bài, có gợi ý, kiểm tra và phản hồi.
+- Hỗ trợ học qua ví dụ, thử nghiệm, quiz và tiến trình cá nhân.
+- Thiết kế theo phong cách neo-brutalism: mạnh mẽ, vui tươi, trực quan và có chiều sâu.
+
+Phong cách tổng thể
+- Neo-brutalism hiện đại, đậm chất giáo dục.
+- Nền sáng, thường là cream, pale yellow hoặc off-white.
+- Màu nhấn: electric blue, hot pink, neon green, orange và black.
+- Viền đen dày 3–4 px.
+- Box-shadow cứng và lệch: ví dụ 6px 6px 0 #000.
+- Góc bo tròn vừa hoặc ít bo, không dùng gradient hay hiệu ứng kính mờ.
+- Nút có border đen, shadow cứng, hover dịch chuyển nhẹ và active làm mất shadow.
+- Typography đậm, rõ ràng, tương phản cao; có thể dùng Google Fonts như Space Grotesk hoặc Outfit.
+- Sử dụng các biểu tượng theo phong cách line icon hoặc emoji đơn giản.
+- Không đặt quá nhiều hiệu ứng animation; ưu tiên trạng thái rõ ràng và chuyển động ngắn.
+
+Hệ thống layout
+- Header cố định phía trên gồm logo, thanh tiến trình, điểm thưởng và nút menu trên mobile.
+- Sidebar desktop hiển thị lộ trình học theo nhóm chủ đề; ẩn hoặc chuyển thành drawer trên mobile.
+- Nội dung chính là khu vực bài học và bài thực hành.
+- Footer hoặc thanh điều hướng cố định gồm nút Bài trước và Bài tiếp theo.
+- Chia trang thành các section rõ ràng: Lý thuyết, Ví dụ trực quan, Playground, Quiz và Tóm tắt.
+- Responsive cho desktop, tablet và mobile; không để overflow ngang.
+- Có trạng thái active, complete, locked và current cho từng bài học.
+
+Lộ trình học đề xuất
+1. CSS là gì và cách CSS tác động lên HTML.
+2. Selector cơ bản:
+   - Element selector: p, h1, div
+   - Class selector: .card
+   - ID selector: #main
+   - Universal selector: *
+   - Attribute selector: [type="text"]
+3. Selector kết hợp:
+   - Group selector: h1, h2
+   - Descendant: .card p
+   - Child: .menu > li
+   - Adjacent sibling: h2 + p
+   - General sibling: h2 ~ p
+4. Pseudo-class:
+   - :hover
+   - :focus
+   - :first-child
+   - :last-child
+   - :nth-child()
+   - :not()
+5. Pseudo-element:
+   - ::before
+   - ::after
+   - ::first-letter
+   - ::selection
+6. Thuộc tính nền tảng:
+   - color, background-color
+   - font-size, font-weight, font-family
+   - width, height
+   - margin, padding
+   - border, border-radius
+   - display
+7. Box model:
+   - content, padding, border, margin
+   - box-sizing
+8. Độ ưu tiên và tính kế thừa:
+   - Thứ tự cascade
+   - !important
+   - Specificity
+   - Inheritance
+9. Responsive cơ bản:
+   - media query
+   - width, min-width, max-width
+   - clamp(), vw và %, nếu phù hợp
+10. Bài tổng hợp:
+    - Nhận diện selector
+    - Viết CSS theo mô tả
+    - Sửa lỗi CSS
+    - Tạo một card UI hoàn chỉnh
+
+Cấu trúc trang chủ / Dashboard
+- Tiêu đề như “HỌC CSS NHƯ CHƠI!”.
+- Thẻ tổng quan gồm:
+  - Bài đã hoàn thành
+  - Dòng streak học tập
+  - Điểm XP
+  - Tiến độ tổng
+- Nút CTA “BẮT ĐẦU HỌC” dẫn tới bài hiện tại.
+- Danh mục ba nhóm:
+  - Chọn phần tử
+  - Điều khiển phần tử
+  - Thách thức thực tế
+- Bản đồ lộ trình có node bài học dạng thẻ hoặc nút neo-brutalist.
+- Thẻ gợi ý bài hôm nay.
+- Phần bài nổi bật và thành tích vừa đạt được.
+
+Cấu trúc trang bài học
+Mỗi bài học nên có:
+1. Breadcrumb hoặc nhãn cấp độ và thời lượng.
+2. Tiêu đề ngắn, dễ hiểu.
+3. Mục tiêu học tập dưới dạng 3–4 bullet.
+4. Giải thích lý thuyết bằng ngôn ngữ đơn giản.
+5. Cú pháp nổi bật:
+   selector {
+     property: value;
+   }
+6. Ví dụ minh họa trực quan.
+7. Playground để người học chỉnh CSS hoặc chọn selector.
+8. Nút Reset, Run và Copy.
+9. Tính năng Xem gợi ý và Hiện đáp án.
+10. Khu vực kiểm tra kết quả tức thì.
+11. Quiz mini hoặc yêu cầu thực hành.
+12. Nút đánh dấu hoàn thành.
+
+Chức năng playground
+- Khu vực code editor đơn giản bằng textarea với cú pháp highlight nếu có thể.
+- Khung HTML mẫu có thể chỉnh hoặc cố định.
+- Khung Preview cập nhật khi nhấn Run hoặc theo chế độ live preview.
+- Cho người học nhập CSS và áp dụng vào preview.
+- Cho phép thu phóng hoặc chọn kích thước preview Desktop/Mobile.
+- Hiển thị phần tử được selector target vào bằng outline màu nổi bật.
+- Khi selector không khớp, hiển thị thông báo: “Không có phần tử nào được chọn”.
+- Khi selector hợp lệ, hiển thị số lượng phần tử được chọn.
+- Thêm nút Reset về mã ban đầu.
+- Có validation cơ bản để ngăn CSS nguy hiểm hoặc sai cú pháp rõ ràng.
+- Không reload toàn trang khi chạy code.
+- Với bài về màu hoặc kích thước, có thể thêm control trượt để xem thay đổi trực quan.
+
+Dạng bài tập
+Tạo ít nhất các loại sau:
+1. Chọn selector phù hợp:
+   Người học nhìn cây HTML và chọn selector để style phần tử mục tiêu.
+2. Sửa selector:
+   Cho một selector sai và yêu cầu chỉnh đúng.
+3. Điền thuộc tính:
+   Điền property hoặc value còn thiếu.
+4. Sắp xếp độ ưu tiên:
+   Kéo thả hoặc chọn thứ tự specificity từ thấp đến cao.
+5. Đoán kết quả:
+   Cho đoạn HTML/CSS và hỏi kết quả hiển thị.
+6. Viết CSS:
+   Người học nhập CSS để đạt mục tiêu do hệ thống mô tả.
+7. Tìm lỗi:
+   Có một lỗi trong CSS; người học chọn dòng hoặc sửa lỗi.
+8. Chế độ Match-the-pair:
+   Ghép selector với mô tả.
+
+Thư viện lesson data
+Thiết kế dữ liệu dưới dạng cấu trúc JSON hoặc JavaScript dễ mở rộng:
+- id
+- title
+- category
+- level
+- estimatedMinutes
+- objectives
+- explanation
+- syntax
+- exampleHTML
+- starterCSS
+- solutionCSS
+- hint
+- previewDescription
+- quiz
+- xp
+- isLocked
+
+Ví dụ về quiz:
+- Câu hỏi
+- Loại câu hỏi
+- Các đáp án
+- Đáp án đúng
+- Giải thích
+- Gợi ý
+- Điểm thưởng
+
+Thiết kế interaction states
+- Default
+- Hover
+- Active/Pressed
+- Focus-visible
+- Success
+- Error
+- Hint open
+- Loading nhẹ
+- Modal open
+- Sidebar open
+- Locked lesson
+- Completed lesson
+
+Accessibility
+- Sử dụng semantic HTML.
+- Mỗi control có label hoặc aria-label.
+- Màu chữ đạt tỉ lệ tương phản tốt.
+- Có focus ring rõ ràng 3px với offset 2px.
+- Không phụ thuộc hoàn toàn vào màu để truyền đạt success/error.
+- Có icon hoặc text kèm trạng thái.
+- Bàn phím có thể điều hướng quiz và playground.
+- Hỗ trợ reduced-motion.
+- Đảm bảo modal có thể đóng bằng Esc.
+- Tất cả hình ảnh, icon trang trí cần alt hoặc aria-hidden hợp lý.
+
+Quy trình lưu tiến trình
+- Lưu bài đã hoàn thành trong localStorage.
+- Lưu XP, streak và bài hiện tại.
+- Lưu bản code nháp của người học.
+- Cho phép reset toàn bộ tiến trình.
+- Xử lý JSON/localStorage an toàn và có fallback khi dữ liệu bị lỗi.
+- Khi hoàn thành bài: hiện toast và cập nhật dashboard.
+
+Các trang hoặc view đề xuất
+- Trang Dashboard
+- Trang Danh mục bài học
+- Trang Bài học
+- Trang Playground tự do
+- Trang Quiz tổng hợp
+- Trang Thành tích
+- Trang Cheatsheet CSS
+- Trang Cài đặt
+
+Tính năng cheat sheet
+- Tra cứu nhanh selector và thuộc tính CSS.
+- Tìm kiếm theo tên hoặc mô tả.
+- Mỗi card có ví dụ ngắn và nút copy.
+- Nhóm theo category:
+  - Basic selector
+  - Combinator
+  - Pseudo
+  - Color
+  - Typography
+  - Box model
+  - Layout
+
+Kiến trúc code đề xuất
+- Không yêu cầu framework nặng nếu sản phẩm tĩnh.
+- Có thể dùng HTML, CSS, JS thuần hoặc React/Vite nếu phù hợp.
+- Tách cấu trúc thành:
+  - components
+  - data
+  - pages/views
+  - styles
+  - utils
+- Nếu dùng React:
+  - giữ state nhất quán
+  - tách lesson content khỏi UI
+  - tạo component reusable cho Card, Button, Modal, Progress, CodeBlock, Quiz
+- Nếu dùng HTML/CSS/JS thuần:
+  - không hard-code quá nhiều nội dung lặp lại
+  - render lesson và quiz từ data
+
+Yêu cầu kỹ thuật
+- Tạo giao diện responsive hoàn chỉnh.
+- Code sạch, dễ đọc, có comment tại các phần phức tạp.
+- Không dùng framework UI nặng nếu không được yêu cầu.
+- Không tạo placeholder mơ hồ như “Lorem ipsum”.
+- Nội dung bằng tiếng Việt và dễ hiểu cho người mới.
+- Không dùng emoji lạm dụng; chỉ dùng khi phù hợp.
+- Có thể chạy trực tiếp bằng trình duyệt hoặc local dev server.
+- Sử dụng font local hoặc Google Fonts hợp lệ.
+- Không thu thập dữ liệu cá nhân.
+- Không có backend trừ khi được yêu cầu.
+
+Hướng dẫn thực thi
+Khi nhận prompt này:
+1. Phân tích yêu cầu thành cấu trúc thư mục và component.
+2. Hỏi hoặc tự xác định stack phù hợp nhất; ưu tiên HTML/CSS/JS thuần nếu chưa có stack trong workspace.
+3. Tạo project theo thứ tự:
+   - index.html
+   - CSS hệ thống neo-brutalist
+   - JavaScript state và navigation
+   - lesson data
+   - playground
+   - quiz
+   - localStorage
+   - responsive và accessibility
+4. Xây dựng MVP trước: Dashboard, sidebar lộ trình, ít nhất 5 bài học, playground, quiz và tiến trình lưu localStorage.
+5. Sau đó mở rộng cheat sheet, achievements và các bài nâng cao.
+6. Kiểm tra bằng cách:
+   - mở preview hoặc chạy server local
+   - kiểm tra console không có lỗi
+   - test desktop và mobile
+   - test keyboard navigation
+   - test các flow hoàn thành bài
+7. Không trả về chỉ ý tưởng; hãy tạo sản phẩm thực tế trong workspace.
+
+Tiêu chí hoàn thành
+- Giao diện rõ ràng, hợp phong cách neo-brutalism.
+- Có ít nhất 5 bài học hoàn chỉnh và 2 loại bài tập khác nhau.
+- Có playground hoạt động thực tế.
+- Có quiz mini với phản hồi đúng/sai và giải thích.
+- Có dashboard tiến trình.
+- Có lưu localStorage.
+- Có thanh điều hướng bài học và sidebar.
+- Có mobile layout hoạt động tốt.
+- Có cheat sheet tra cứu cơ bản.
+- Code có thể nâng cấp thêm nhiều lesson mà không cần viết lại UI.
+
+Thông báo thành công mong muốn
+Sau khi hoàn thành, hãy tóm tắt:
+- Những file đã tạo
+- Cách chạy project
+- Tính năng chính đã thêm
+- Hướng dẫn test nhanh

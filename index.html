@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#f7f1dd" />
+  <title>CSS LAB — Học CSS như chơi</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@500&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="app-shell">
+    <aside class="sidebar" id="sidebar" aria-label="Lộ trình học">
+      <a class="brand" href="#dashboard" aria-label="CSS Lab - Trang chủ">
+        <span class="brand-mark">&lt;/&gt;</span>
+        <span>CSS <strong>LAB</strong></span>
+      </a>
+
+      <nav class="lesson-nav" id="lessonNav"></nav>
+
+      <div class="sidebar-card">
+        <span class="sidebar-card__label">Mục tiêu hôm nay</span>
+        <strong id="sidebarXp">120 / 300 XP</strong>
+        <div class="progress-track"><span id="sidebarProgress" style="width:40%"></span></div>
+      </div>
+    </aside>
+
+    <div class="page">
+      <header class="topbar">
+        <button class="icon-button menu-button" id="menuButton" aria-label="Mở menu" aria-expanded="false">☰</button>
+        <div class="course-status">
+          <span>Tiến độ khóa học</span>
+          <div class="top-progress" role="progressbar" aria-label="Tiến độ khóa học" aria-valuemin="0" aria-valuemax="100" aria-valuenow="20">
+            <span id="topProgress"></span>
+          </div>
+          <strong id="topProgressText">20%</strong>
+        </div>
+        <div class="top-actions">
+          <button class="xp-chip" id="xpChip" aria-label="Điểm kinh nghiệm">⚡ <span id="xpValue">120 XP</span></button>
+          <button class="avatar" id="profileButton" aria-label="Mở hồ sơ">H</button>
+        </div>
+      </header>
+
+      <main id="app" tabindex="-1"></main>
+    </div>
+  </div>
+
+  <div class="sidebar-backdrop" id="sidebarBackdrop"></div>
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script src="app.js"></script>
+</body>
+</html>
